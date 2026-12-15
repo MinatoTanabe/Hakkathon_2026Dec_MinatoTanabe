@@ -1,0 +1,19 @@
+{
+  "dataset": "現存植生図2024 関東ブロック",
+  "catalog": "環境省 環境ジオポータル",
+  "dataset_page": "https://geoportal.env.go.jp/datasets/490a48eaae6d464f8feacc50ad5bf6e5_0/about",
+  "license": "CC BY 4.0",
+  "api_service": "https://svr-moej.gisservice.jp/arcgis/rest/services/Hosted/veg2024bk3/FeatureServer/0/query",
+  "query_geometry_bbox_wgs84": [
+    139.086759,
+    35.927225,
+    139.178644,
+    36.008907
+  ],
+  "spatial_rel": "esriSpatialRelIntersects",
+  "feature_count": 986,
+  "fetched_at_utc": "2026-12-15T04:31:20.057569+00:00",
+  "boundary_source": "https://raw.githubusercontent.com/furuhashilab/YOKOZEatlas2026/main/data/ysdi/Boudary/YokozeTownBoundary_OSM.geojson",
+  "boundary_license": "ODbL (OpenStreetMap contributors)",
+  "note": "RAWは横瀬町行政界の外接矩形と交差するフィーチャ。町域への切り出しは処理工程で行う。"
+}

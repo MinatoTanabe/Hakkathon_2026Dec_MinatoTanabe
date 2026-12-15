@@ -1,0 +1,113 @@
+{
+  "period_label": "1979-1998調査（1/50,000現存植生図）",
+  "town_area_ha": 4932.8,
+  "vegetation_mapped_ha": 4932.8,
+  "coverage_pct": 100.0,
+  "forest_ha": 3923.3,
+  "forest_pct_of_town": 79.5,
+  "by_category": [
+    {
+      "category": "植林地",
+      "area_ha": 2189.8,
+      "pct_of_town": 44.4
+    },
+    {
+      "category": "二次林",
+      "area_ha": 1701.1,
+      "pct_of_town": 34.5
+    },
+    {
+      "category": "市街地等",
+      "area_ha": 335.4,
+      "pct_of_town": 6.8
+    },
+    {
+      "category": "農耕地（水田・畑）",
+      "area_ha": 321.4,
+      "pct_of_town": 6.5
+    },
+    {
+      "category": "二次草原（背の低い草原）",
+      "area_ha": 261.2,
+      "pct_of_town": 5.3
+    },
+    {
+      "category": "自然草原",
+      "area_ha": 46.7,
+      "pct_of_town": 0.9
+    },
+    {
+      "category": "農耕地（樹園地）",
+      "area_ha": 34.1,
+      "pct_of_town": 0.7
+    },
+    {
+      "category": "自然林",
+      "area_ha": 32.4,
+      "pct_of_town": 0.7
+    },
+    {
+      "category": "開放水域",
+      "area_ha": 9.4,
+      "pct_of_town": 0.2
+    },
+    {
+      "category": "二次草原（背の高い草原）",
+      "area_ha": 1.2,
+      "pct_of_town": 0.0
+    }
+  ],
+  "top_legends": [
+    {
+      "legend_name": "スギ・ヒノキ・サワラ植林",
+      "area_ha": 2134.0,
+      "pct_of_town": 43.3
+    },
+    {
+      "legend_name": "コナラ－クリ群落",
+      "area_ha": 1261.0,
+      "pct_of_town": 25.6
+    },
+    {
+      "legend_name": "ミズナラ－クリ群落",
+      "area_ha": 389.4,
+      "pct_of_town": 7.9
+    },
+    {
+      "legend_name": "伐跡群落",
+      "area_ha": 253.8,
+      "pct_of_town": 5.1
+    },
+    {
+      "legend_name": "市街地",
+      "area_ha": 204.6,
+      "pct_of_town": 4.1
+    },
+    {
+      "legend_name": "畑地雑草群落",
+      "area_ha": 187.2,
+      "pct_of_town": 3.8
+    },
+    {
+      "legend_name": "水田雑草群落",
+      "area_ha": 112.9,
+      "pct_of_town": 2.3
+    },
+    {
+      "legend_name": "採石場",
+      "area_ha": 92.1,
+      "pct_of_town": 1.9
+    },
+    {
+      "legend_name": "アカマツ－ヤマツツジ群集",
+      "area_ha": 50.7,
+      "pct_of_town": 1.0
+    },
+    {
+      "legend_name": "石灰岩地植生",
+      "area_ha": 46.7,
+      "pct_of_town": 0.9
+    }
+  ],
+  "feature_count": 642
+}
