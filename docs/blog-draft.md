@@ -71,8 +71,8 @@
 
 ## リンク
 
-- ウェブマップ: （GitHub Pages URLを入れる）
-- リポジトリ: （GitHub URLを入れる）
+- ウェブマップ: https://minatotanabe.github.io/Hakkathon_2026Dec_MinatoTanabe/
+- リポジトリ: https://github.com/MinatoTanabe/Hakkathon_2026Dec_MinatoTanabe
 - データ出典: 現存植生図2024・1/50,000現存植生図
   （環境省生物多様性センター、CC BY 4.0）を加工。
   町境界は © OpenStreetMap contributors（ODbL）、背景は地理院タイル。
